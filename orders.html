@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexaPro - Kelola data pesanan pelanggan Anda.">
+  <title>Orders — NexaPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="orders.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">Nexa<span>Pro</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html#fitur">Fitur</a>
+        <a href="index.html#harga">Harga</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="orders.html" class="active">Orders</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#order" class="btn btn-primary btn-sm">Mulai Sekarang</a>
+        <button class="hamburger" id="hamburger" aria-label="Buka menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HEADER ===== -->
+  <section class="orders-head">
+    <div class="container">
+      <span class="section-tag">Dashboard</span>
+      <h1>Data <span class="accent">Orders</span></h1>
+      <p>Pantau pesanan pelanggan dan status langganan mereka.</p>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="orders-stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">📦</span>
+          <strong id="statTotal">0</strong>
+          <span>Total Order</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">✅</span>
+          <strong id="statActive">0</strong>
+          <span>Aktif</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🕐</span>
+          <strong id="statPending">0</strong>
+          <span>Menunggu</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">❌</span>
+          <strong id="statCanceled">0</strong>
+          <span>Dibatalkan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TABLE ===== -->
+  <section class="orders-list">
+    <div class="container">
+      <div class="orders-toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Cari nama, email, atau ID order...">
+        </div>
+        <div class="filter-group">
+          <button class="filter-btn active" data-filter="semua">Semua</button>
+          <button class="filter-btn" data-filter="aktif">Aktif</button>
+          <button class="filter-btn" data-filter="pending">Menunggu</button>
+          <button class="filter-btn" data-filter="batal">Dibatalkan</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>ID Order</th>
+              <th>Nama</th>
+              <th>Email</th>
+              <th>Paket</th>
+              <th>Tanggal</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="ordersBody"></tbody>
+        </table>
+      </div>
+
+      <p class="orders-empty" id="ordersEmpty" hidden>Belum ada order yang cocok dengan pencarian Anda.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NexaPro. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="orders.js"></script>
+</body>
+</html>
