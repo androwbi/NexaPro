@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexaPro - Platform SaaS untuk meningkatkan produktivitas tim Anda.">
+  <title>NexaPro — Platform Produktivitas Tim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="logo">Nexa<span>Pro</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#fitur">Fitur</a>
+        <a href="#promo">Promo</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#order" class="btn btn-primary btn-sm">Mulai Sekarang</a>
+        <button class="hamburger" id="hamburger" aria-label="Buka menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge">🚀 Aplikasi #1 untuk Tim Produktif</span>
+        <h1>Tingkatkan Produktivitas Tim Anda <span class="accent">2x Lebih Cepat</span></h1>
+        <p>NexaPro adalah platform SaaS yang menggabungkan manajemen proyek, kolaborasi tim, dan otomasi tugas dalam satu tempat. Tanpa ribet, tanpa aplikasi tambahan.</p>
+        <div class="hero-cta">
+          <a href="#order" class="btn btn-primary btn-lg">Coba Gratis 14 Hari</a>
+          <a href="#fitur" class="btn btn-outline btn-lg">Lihat Fitur</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12.000+</strong><span>Tim Aktif</span></div>
+          <div class="stat"><strong>98%</strong><span>Kepuasan</span></div>
+          <div class="stat"><strong>4.9/5</strong><span>Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-mockup reveal">
+        <div class="mockup-window">
+          <div class="mockup-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-sidebar">
+              <div class="mb-item active"></div>
+              <div class="mb-item"></div>
+              <div class="mb-item"></div>
+              <div class="mb-item"></div>
+            </div>
+            <div class="mockup-main">
+              <div class="mm-header"></div>
+              <div class="mm-row"></div>
+              <div class="mm-row"></div>
+              <div class="mm-row"></div>
+              <div class="mm-chart"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-float float-1">✓ Proyek Selesai</div>
+        <div class="mockup-float float-2">📈 +32% Efisiensi</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FITUR ===== -->
+  <section class="features" id="fitur">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Fitur Unggulan</span>
+        <h2>Semua yang Anda Butuhkan dalam Satu Platform</h2>
+        <p>Alat lengkap untuk mengelola, mengotomatiskan, dan mengukur pekerjaan tim Anda.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>Manajemen Proyek</h3>
+          <p>Buat kanban board, timeline, dan task list dalam hitungan menit.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🤝</div>
+          <h3>Kolaborasi Real-time</h3>
+          <p>Komentar, @mention, dan berbagi file bekerja secara bersamaan.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">⚡</div>
+          <h3>Otomasi Tugas</h3>
+          <p>Atur workflow otomatis untuk tugas berulang. Hemat 10+ jam per minggu.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📈</div>
+          <h3>Analitik & Laporan</h3>
+          <p>Pantau performa tim dengan dashboard dan laporan yang jelas.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔒</div>
+          <h3>Keamanan Tingkat Lanjut</h3>
+          <p>Enkripsi end-to-end dan kontrol akses berbasis peran.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📱</div>
+          <h3>Akses di Mana Saja</h3>
+          <p>Sinkronisasi otomatis di web, desktop, dan perangkat mobile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMO / COUNTDOWN ===== -->
+  <section class="promo" id="promo">
+    <div class="container promo-box reveal">
+      <span class="section-tag">Penawaran Terbatas</span>
+      <h2>Diskon 40% untuk Paket Tahunan</h2>
+      <p>Gunakan kode <strong>NEXA40</strong> — hanya berlaku hingga penghitung waktu habis!</p>
+      <div class="countdown" id="countdown">
+        <div class="count-item">
+          <span class="count-num" id="countDays">00</span>
+          <span class="count-label">Hari</span>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-item">
+          <span class="count-num" id="countHours">00</span>
+          <span class="count-label">Jam</span>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-item">
+          <span class="count-num" id="countMins">00</span>
+          <span class="count-label">Menit</span>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-item">
+          <span class="count-num" id="countSecs">00</span>
+          <span class="count-label">Detik</span>
+        </div>
+      </div>
+      <a href="#order" class="btn btn-light btn-lg">Klaim Diskon Sekarang</a>
+    </div>
+  </section>
+
+  <!-- ===== HARGA ===== -->
+  <section class="pricing" id="harga">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Harga</span>
+        <h2>Pilih Paket yang Sesuai</h2>
+        <p>Mulai gratis. Upgrade kapan saja sesuai kebutuhan tim Anda.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <h3>Basic</h3>
+          <p class="price"><span class="currency">Rp</span>0<span class="period">/bulan</span></p>
+          <ul class="price-list">
+            <li>Hingga 3 anggota</li>
+            <li>10 proyek aktif</li>
+            <li>Manajemen tugas dasar</li>
+            <li>Dukungan email</li>
+          </ul>
+          <a href="#order" class="btn btn-outline btn-block">Mulai Gratis</a>
+        </div>
+        <div class="price-card featured reveal">
+          <span class="badge-featured">Paling Populer</span>
+          <h3>Pro</h3>
+          <p class="price"><span class="currency">Rp</span>99.000<span class="period">/bulan</span></p>
+          <ul class="price-list">
+            <li>Hingga 20 anggota</li>
+            <li>Proyek tanpa batas</li>
+            <li>Otomasi & integrasi</li>
+            <li>Analitik lanjutan</li>
+            <li>Dukungan prioritas 24/7</li>
+          </ul>
+          <a href="#order" class="btn btn-primary btn-block">Coba 14 Hari Gratis</a>
+        </div>
+        <div class="price-card reveal">
+          <h3>Enterprise</h3>
+          <p class="price"><span class="currency">Rp</span>Hubungi<span class="period"> kami</span></p>
+          <ul class="price-list">
+            <li>Anggota tanpa batas</li>
+            <li>SSO & keamanan lanjutan</li>
+            <li>Manajer akun khusus</li>
+            <li>SLA 99,9% uptime</li>
+          </ul>
+          <a href="#order" class="btn btn-outline btn-block">Hubungi Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">FAQ</span>
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question">Apakah ada masa uji coba gratis?<span class="faq-icon"></span></button>
+          <div class="faq-answer"><p>Ya! Anda bisa mencoba paket Pro secara gratis selama 14 hari tanpa perlu kartu kredit.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Bisakah saya membatalkan langganan kapan saja?<span class="faq-icon"></span></button>
+          <div class="faq-answer"><p>Tentu. Langganan bisa dibatalkan kapan saja dari pengaturan akun, dan tidak ada biaya tersembunyi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Apakah data saya aman?<span class="faq-icon"></span></button>
+          <div class="faq-answer"><p>Keamanan adalah prioritas kami. Semua data dienkripsi end-to-end dengan backup harian otomatis.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Apakah ada batasan jumlah proyek di paket Basic?<span class="faq-icon"></span></button>
+          <div class="faq-answer"><p>Di paket Basic, Anda dibatasi maksimal 10 proyek aktif dan 3 anggota tim. Upgrade ke Pro untuk tanpa batas.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Metode pembayaran apa saja yang didukung?<span class="faq-icon"></span></button>
+          <div class="faq-answer"><p>Kami mendukung kartu kredit/debit, transfer bank, GoPay, OVO, dan DANA untuk pembayaran lokal.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDER FORM ===== -->
+  <section class="order" id="order">
+    <div class="container order-grid">
+      <div class="order-info reveal">
+        <span class="section-tag">Mulai Sekarang</span>
+        <h2>Siap Meningkatkan Produktivitas Tim?</h2>
+        <p>Isi formulir di samping dan tim kami akan menghubungi Anda dalam waktu 24 jam.</p>
+        <ul class="order-benefits">
+          <li>✓ Setup gratis dibantu tim kami</li>
+          <li>✓ Gratis 14 hari paket Pro</li>
+          <li>✓ Tanpa kartu kredit</li>
+        </ul>
+      </div>
+      <div class="order-form reveal">
+        <form id="orderForm" novalidate>
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+            <small class="error-msg" data-error-for="name"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            <small class="error-msg" data-error-for="email"></small>
+          </div>
+          <div class="form-group">
+            <label for="package">Paket Pilihan</label>
+            <select id="package" name="package">
+              <option value="basic">Basic (Gratis)</option>
+              <option value="pro">Pro (Rp99.000/bulan)</option>
+              <option value="enterprise">Enterprise</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Kirim Permintaan</button>
+          <p class="form-success" id="formSuccess" hidden>✅ Terima kasih! Pesanan Anda telah kami terima.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">Nexa<span>Pro</span></a>
+        <p>Platform SaaS untuk meningkatkan produktivitas tim Anda.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Produk</h4>
+        <a href="#fitur">Fitur</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-links">
+        <h4>Perusahaan</h4>
+        <a href="#order">Tentang Kami</a>
+        <a href="#order">Karier</a>
+        <a href="#order">Kontak</a>
+      </div>
+      <div class="footer-links">
+        <h4>Ikuti Kami</h4>
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NexaPro. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
