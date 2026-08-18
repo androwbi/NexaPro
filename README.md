@@ -1,0 +1,48 @@
+# NexaPro 🚀
+
+Platform SaaS untuk meningkatkan produktivitas tim Anda 2x lebih cepat. Landing page yang menggabungkan manajemen proyek, kolaborasi tim, dan otomasi tugas dalam satu tempat.
+
+## ✨ Fitur
+
+- **Manajemen Proyek** — Kanban board, timeline, dan task list
+- **Kolaborasi Real-time** — Komentar, @mention, dan berbagi file
+- **Otomasi Tugas** — Workflow otomatis untuk tugas berulang
+- **Analitik & Laporan** — Dashboard performa tim yang jelas
+- **Keamanan Tingkat Lanjut** — Enkripsi end-to-end & kontrol akses berbasis peran
+- **Akses di Mana Saja** — Sinkronisasi web, desktop, dan mobile
+
+## 🛠️ Teknologi
+
+- HTML5
+- CSS3 (custom, tanpa framework)
+- Vanilla JavaScript (ES6)
+
+## 🚀 Cara Menjalankan
+
+Buka `index.html` langsung di browser, atau jalankan server lokal:
+
+```bash
+# Python
+python3 -m http.server 8000
+# lalu buka http://localhost:8000
+```
+
+## 🎯 Fitur Interaktif
+
+- **Navbar responsif** dengan menu hamburger di layar kecil
+- **Countdown promo** — diskon 40% paket tahunan (kode `NEXA40`)
+- **Accordion FAQ** — pertanyaan yang bisa dibuka/tutup
+- **Form pemesanan** dengan validasi nama & email
+- **Animasi scroll reveal** saat elemen masuk layar
+
+## 💰 Paket Harga
+
+| Paket | Harga | Cocok untuk |
+|-------|-------|-------------|
+| Basic | Rp0/bulan | Tim kecil (s.d. 3 anggota) |
+| Pro | Rp99.000/bulan | Tim berkembang (s.d. 20 anggota) |
+| Enterprise | Hubungi kami | Perusahaan besar |
+
+## 📄 Lisensi
+
+© 2026 NexaPro. Semua hak dilindungi.
