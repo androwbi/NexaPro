@@ -116,12 +116,49 @@ orderForm.addEventListener('submit', (event) => {
 
   if (!valid) return;
 
-  // Simulasi kirim data (belum ada backend)
-  formSuccess.hidden = false;
-  orderForm.reset();
-  setTimeout(() => {
-    formSuccess.hidden = true;
-  }, 5000);
+  // Kirim data ke backend (Flask API)
+  const submitBtn = orderForm.querySelector('button[type="submit"]');
+  const formData = {
+    name: nameInput.value.trim(),
+    email: emailInput.value.trim(),
+    package: document.getElementById('package').value,
+  };
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Mengirim...';
+
+  fetch('/api/orders', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(formData),
+  })
+    .then((response) => response.json())
+    .then((result) => {
+      if (result.success) {
+        formSuccess.hidden = false;
+        orderForm.reset();
+        setTimeout(() => {
+          formSuccess.hidden = true;
+        }, 5000);
+      } else {
+        const errors = result.errors || [];
+        errors.forEach((err) => {
+          const input = document.getElementById(err.field);
+          if (input) {
+            input.classList.add('error');
+            document.querySelector(`[data-error-for="${err.field}"]`).textContent =
+              err.message;
+          }
+        });
+      }
+    })
+    .catch(() => {
+      alert('Terjadi kesalahan. Pastikan server berjalan di localhost:5000.');
+    })
+    .finally(() => {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Kirim Permintaan';
+    });
 });
 
 // ===== 6. REVEAL ANIMATION (fade-in saat scroll) =====
